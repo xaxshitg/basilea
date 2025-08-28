@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.42">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Diego Pedraza Barajas 2105940X Abigail Sampedro Gutierrez 2105944A Ana Berenice Garcia Hernandez 2105931K">
+
+<title>Credimetrics y Basilea II</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="index_files/libs/clipboard/clipboard.min.js"></script>
+<script src="index_files/libs/quarto-html/quarto.js"></script>
+<script src="index_files/libs/quarto-html/popper.min.js"></script>
+<script src="index_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="index_files/libs/quarto-html/anchor.min.js"></script>
+<link href="index_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="index_files/libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="index_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="index_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="index_files/libs/bootstrap/bootstrap-1bc8a17f135ab3d594c857e9f48e611b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body>
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+<div class="quarto-alternate-formats"><h2>Otros formatos</h2><ul><li><a href="index.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></div>
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Credimetrics y Basilea II</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Autor/a</div>
+    <div class="quarto-title-meta-contents">
+             <p>Diego Pedraza Barajas 2105940X<br>
+Abigail Sampedro Gutierrez 2105944A<br>
+Ana Berenice Garcia Hernandez 2105931K </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="logo.png" class="img-fluid" style="width:25.0%"></p>
+<section id="ver-presentacion" class="level3">
+<h3 class="anchored" data-anchor-id="ver-presentacion"><a href="presentacion.html" target="_blank"> Ver presentacion</a></h3>
+</section>
+<section id="introducción" class="level2">
+<h2 class="anchored" data-anchor-id="introducción">Introducción</h2>
+<p>La administración de riesgos es el conjunto de diversos procesos que se usan para analizar, identificar, evaluar y controlar las posibles consecuencias de los riesgos a los que se exponen las empresas y así poder reducirlos, evitarlos o transferirlos.</p>
+<p>En el presente escrito abordaremos un poco de la historia de cómo va surgiendo y evolucionando la administración de riesgos a lo largo del tiempo y como debido a problemáticas en el sector crediticio surgen modelos como lo es Creditmetrics, que fue desarrollado por J.P. Morgan en la década de 1990. También veremos la relación e importancia que tiene este último con el acuerdo internacional Basilea II, cuyo objetivo fue mejorar la forma en que los bancos miden y gestionan sus riesgos, sobre todo por las carencias que hubo con el Basilea I.</p>
+</section>
+<section id="antecedentes-históricos-de-la-administración-de-riesgos" class="level2">
+<h2 class="anchored" data-anchor-id="antecedentes-históricos-de-la-administración-de-riesgos">Antecedentes históricos de la administración de riesgos</h2>
+<p>La palabra riesgo proviene del latin <em>resicare</em>, que significa atreverse o transitar por un sendero peligroso, con una connotación negativa relacionada con el peligro.</p>
+<p>En el contexto que nos compete dentro de la administración de riesgos se puede definir al riesgo como la probabilidad de que un evento incierto, interno o externo, afecte al desarrollo u objetivos de una organización, inversión o proyecto, generando daños o pérdidas.</p>
+<p>La gestión de riesgos tiene sus orígenes en la antigüedad, cuando los comerciantes utilizaban contratos de seguros para proteger sus mercancías durante los viajes marítimos con el fin de mitigar las pérdidas, pero no fue hasta la edad media donde tuvimos los primeros antecedentes que se tienen del uso de la probabilidad, datan del siglo XVI, en el libro titulado “El libro de mi vida” donde se inició el estudio de los juegos de azar que servirán más adelante para determinar las probabilidades de los riesgos como los conocemos.</p>
+<p>En la primera década del Siglo XX la gestión de riesgos se basaba en seguros contra siniestros de origen natural.</p>
+<p>Fue hasta 1950 en Estados Unidos que se fundó la ASIM, una asociación profesional dedicada a promover la práctica de la gestión de riesgo, ellos publicaban Risk Management Magazine.</p>
+<p>En 1959, Harry Markowitz, premio nobel de economía, la uso para el desarrollo de la teoría de portafolios, donde se habló de que a medida en que se añaden activos a una cartera de inversión, el riesgo (medido a través de de desviación estándar) disminuye como consecuencia de la diversificación.</p>
+<p>En México se inició la aplicación de la Administración de Riesgos en 1972, cuando un grupo de personas encargadas del manejo de los programas de seguros establecieron contacto con la ASIM (American Society of Insurance Management). Y en 1973, se fundó en México la AMARAC (Asociación Mexicana de Administradores de Riesgos, A.C.) AMARAC se asoció a la Risk and Insurance Management Society (RIMS), nuevo nombre de la ASIM e inició contacto con la Association of Insurance and Risk Managers in Industry Commerce (AIRMIC). Y por último en 1984 se cambió el nombre por el IMARAC (Instituto Mexicano de Administradores de Riesgos, A.C.).</p>
+<p>Mientras eso sucede en México, en 1974 nace el Comité de Basilea, tras la quiebra de bancos alemanes y estadounidenses ese mismo año, que más adelante veremos su importancia, funciones y sus acuerdos. En 1988 se publica el primer Acuerdo de Capital de Basilea que establece un requerimiento mínimo global de capital bancario del 8% del activo ponderado por riesgo.</p>
+<p>En 1999 se presentó el primer borrador de Basilea II y se publicó hasta 2004, con los tres pilares definitivos para la suficiencia de capital de los bancos y se adoptó en México hasta el 2008.</p>
+<p>En 2010 se lanzaron las bases de Basilea III en respuesta a la crisis subprime, una serie de normas para reforzar el capital y la gobernanza bancaria, que a partir de 2013 entraron en vigor.</p>
+<p>La pandemia de COVID-19 de 2020 a 2021 puso en evidencia la necesidad de planes de continuidad de negocios y gestión dinámica de riesgos empresariales. Antes de la pandemia la gestión del riesgo era relativamente estática.</p>
+</section>
+<section id="creditmetrics" class="level2">
+<h2 class="anchored" data-anchor-id="creditmetrics">CreditMetrics</h2>
+<p>Gracias a la deuda latinoamericana de los años 80 y otras crisis financieras, salieron a la luz las carencias que tenían los bancos al momento de gestionar el riesgo de crédito, solo contaban con procesos cualitativos, realmente no tenían forma de cuantificar dicho riesgo y poder conocer como esto a su vez podría afectar a todo un portafolio y su calidad crediticia. En 1984 nace un sistema llamado RiskMetrics, que introdujo la metodología del VaR (valor en riesgo) para riesgos de mercado, fue lanzado por J.P. Morgan y como tuvo mucho auge se buscó aplicar este modelo a el área del crédito, es por eso que en 1997 se lanzó el método CreditMetrics, que trataba de medir cuánto se podía perder si los deudores caían en incumplimiento o había fluctuaciones en su calificación crediticia.</p>
+<p>Este modelo es aplicable a diferentes tipos de instituciones. Por ejemplo, los bancos comerciales y de desarrollo lo emplean para evaluar el riesgo de sus carteras de crédito y para identificar aquellos préstamos menos rentables considerando la relación riesgo-retorno. De forma similar, los administradores de fondos de inversión pueden usarlo para el análisis del riesgo asociado a bonos corporativos, también es útil para empresas que mantienen un portafolio de acreditados, así como para casas de bolsa y bancos de inversión, ya que les permite estimar la exposición al riesgo de crédito derivado de operaciones con contrapartes consideradas riesgosas, como los Swaps. Además el modelo facilita la valoración de dichas transacciones mediante el uso de estadísticas descriptivas como la Pérdida Crediticia y el Valor en Riesgo.</p>
+<p>A diferencia de modelos tradicionales que solo consideran el incumplimiento, este modelo incorpora también las migraciones de calificación crediticia; el objetivo principal es estimar la distribución de pérdidas y ganancias posibles en un horizonte determinado (casi siempre 1 año), y a partir de ahí calcular medidas estadísticas como las ya mencionadas: Pérdida Esperada y Valor en Riesgo Crediticio. Como el horizonte es a un año, es importante señalar que este modelo no está diseñado para analizar cambios diarios, por el contrario este modelo busca dar respuesta a la pregunta de si el año entrante será un mal o buen año.</p>
+<p>La Pérdida Esperada en CreditMetrics es el promedio ponderado de pérdidas de todos los escenarios posibles, sirve como base para diferenciar lo que puede anticiparse de lo que es impredecible, y que permite tanto la gestión de riesgos como la planificación de capital en un portafolio de crédito. En cuanto al VaR, para estimarlo con este modelo se requieren de 5 fases:</p>
+<ol type="1">
+<li>En base a la información de las empresas calificadoras o con los sistemas de calificación de crédito interno se construye una matriz de probabilidades de transición que muestran la probabilidad de que un emisor cambie de categoría en un año. En México hay tres empresas que califican la calidad crediticia de los instrumentos de deuda: Clasificadora de Riesgos, Duff &amp; Phelps de México y Standar &amp; Poor’s. Ejemplo:</li>
+</ol>
+<p>Matriz de Probabilidad de Migración en la Calidad Crediticia de un Crédito</p>
+<p><img src="imagen.png" class="img-fluid"></p>
+<p>Esta matriz se construyó como el promedio de las matrices anuales de migración de 1998 a 2003. La matriz de transición estimada supone que los cambios de calidad crediticia de esos papeles se presentan cada año.</p>
+<ol start="2" type="1">
+<li><p>Se estima el valor de recuperación del instrumento en el caso de presentarse un incumplimiento de pago.</p></li>
+<li><p>Se estima el precio de mercado del activo, este depende de su calificación crediticia: a mayor riesgo, mayor tasa de descuento y, por lo tanto, menor valor de mercado, CreditMetrics calcula cuánto valdría el activo bajo cada posible cambio de calificación.</p></li>
+<li><p>Se construye la distribución de probabilidad del precio del bono, dadas las diferentes calificaciones crediticias. Al multiplicar cada posible valor futuro del activo por la probabilidad correspondiente de la matriz de transición, se obtiene dicha distribución. Para un portafolio, esto se hace con todos los instrumentos, considerando además la correlación entre emisores.</p></li>
+<li><p>Se estima el VaR crediticio, para eso CreditMetrics utiliza un indicador que es la desviación estándar, supone que la distribución de probabilidades del precio del crédito es normal por lo que el VaR se puede calcular de manera paramétrica.</p></li>
+</ol>
+<p>Ahora veremos algunas de las ventajas de usar CreditMetrics:</p>
+<ul>
+<li><p>Análisis cuantitativo riguroso, como este modelo utiliza distribuciones de probabilidad de transición de calificaciones crediticias para proyectar escenarios de riesgos hace que sea más fácil anticipar las pérdidas potenciales con base en datos estadísticos sólidos, lo que mejora la precisión en la gestión del riesgo.</p></li>
+<li><p>Evaluación integral de carteras, como además de analizar de manera aislada una inversión, mide cómo los cambios en la calificación de un emisor afectan el riesgo total de una cartera diversificada, ayuda a los gestores de fondos, bancos o capital de riesgo a tener en cuenta la exposición global.</p></li>
+<li><p>Fortalecimiento de las relaciones con inversores, una empresa o startup que pueda demostrar un perfil de bajo riesgo gracias a CreditMetrics, tendrá más facilidad para adquirir financiamiento.</p></li>
+<li><p>Cumplimiento regulatorio, CreditMetrics contribuye a satisfacer las exigencias de Basilea II y Basilea III, que obligan a cuantificar con precisión el riesgo de crédito y mantener adecuados niveles de capital.</p></li>
+<li><p>Apoyo en la toma de decisiones estratégicas, por ejemplo, una empresa podría retrasar un plan de expansión si se logra anticipar una posible rebaja en su calificación crediticia, evitando así escenarios desfavorables.</p></li>
+</ul>
+<p>También me gustaría retomar y definir un poco algunos de los conceptos ya mencionados:</p>
+<ul>
+<li><p>Valor en Riesgo (VaR): Establece la pérdida máxima que puede experimentar una inversión dentro de un horizonte temporal, dado un nivel de confianza, normalmente 95% o 99%.</p></li>
+<li><p>Matriz de transición: Es la principal herramienta para determinar la probabilidad de que un crédito con una calificación determinada cambie de calificación crediticia durante un periodo específico. A esta probabilidad se le conoce como probabilidad de migración en la calidad de un crédito.</p></li>
+<li><p>Calidad crediticia: Es un indicador que mide la solvencia de un emisor (deudor), el objetivo es que el posible comprador (acreedor) de su deuda conozca la capacidad del sudor de cumplir con los plazos acordados.</p></li>
+<li><p>Calificación crediticia: Es una evaluación que indica qué tan fiable es una persona, empresa o gobierno para pagar sus deudas.</p></li>
+<li><p>Probabilidad de incumplimiento o Default: Es un elemento importante en la evaluación del riesgo de crédito, se produce cuando un deudor deja de realizar los pagos correspondientes a su acreedor.</p></li>
+</ul>
+</section>
+<section id="basilea" class="level2">
+<h2 class="anchored" data-anchor-id="basilea">Basilea</h2>
+<section id="qué-es-el-comité-de-basilea" class="level3">
+<h3 class="anchored" data-anchor-id="qué-es-el-comité-de-basilea">¿Qué es el comité de Basilea?</h3>
+<p>El comité de Basilea se constituye en 1974 por los gobernadores de los bancos centrales del Grupo de los Diez (G-10). Con motivo de la crisis originada por la insolvencia de los bancos Bankhaus Herstatt y Franklin National Bank con el objetivo de emitir recomendaciones y estándares para fortalecer la regulación y supervisión bancaria.</p>
+<p>Está integrado actualmente por 45 jurisdicciones por representantes de distintos bancos centrales y autoridades de supervisión bancaria de varios países. Su secretaría permanente está en el Banco de Pagos Internacionales (BIS), en Basilea, Suiza.</p>
+</section>
+<section id="necesidad-de-basilea-ii-frente-a-basilea-i" class="level3">
+<h3 class="anchored" data-anchor-id="necesidad-de-basilea-ii-frente-a-basilea-i">Necesidad de Basilea II frente a Basilea I</h3>
+<p>Basilea II fue necesaria debido a que se quedó corto frente a la evolución de los mercados financieros, debido principalmente a su simplicidad excesiva. Solo establecía un requerimiento mínimo de capital del 8% de los activos ponderados por riesgo, la ponderación era muy general. No diferencia entre prestatarios muy solventes y otros más riesgosos, lo que ocasiona el arbitraje regulatorio, los bancos buscaban activos con mayor rentabilidad pero con la misma ponderación de riesgo, aumentando la exposición sin más capital.</p>
+<p>Otra razón para el cambio fue la aparición de otros instrumentos financieros: derivados, titulizaciones, operaciones transfronterizas, etc.</p>
+</section>
+<section id="basilea-ii" class="level3">
+<h3 class="anchored" data-anchor-id="basilea-ii">Basilea II</h3>
+<p>Los acuerdos de Basilea son un conjunto de normas internacionales de regulación bancaria, que su objetivo principal es asegurar que los bancos del mundo sean sólidos y estables, donde se les sugiere el mantener un nivel de capital mínimo suficiente para cubrir los riesgos que asumen. Para lograr este objetivo se basan en un esquema de tres pilares fundamentales que desarrollaremos de uno a la vez.</p>
+<section id="sección-segunda-el-primer-pilar" class="level4">
+<h4 class="anchored" data-anchor-id="sección-segunda-el-primer-pilar">Sección segunda: el Primer pilar</h4>
+<p>En esta sección calcularemos los requerimientos mínimos de capital para los riesgos de crédito, de mercado y operativo. El coeficiente de capital se obtiene utilizando la definición de capital regulador y de los activos ponderados por su nivel de riesgo, y en ningún caso podrá ser inferior al 8% del capital total y el capital de nivel de Nivel 2 queda limitado al 100% del capital de Nivel 1. El capital de Nivel 1 es el capital principal del banco, el de mayor cantidad y siempre está disponible para absorber pérdidas, mientras que el capital de Nivel 2 es el capital complementario, menos sólido por su disponibilidad que no es de forma inmediata.</p>
+<p>El coeficiente mínimo de capital se basa en la aplicación del Acuerdo de 1988 y se obtiene aplicando un factor de ajuste a la cantidad del 8% de los activos ponderados por el riesgo más las deducciones de capital del Nivel 1 y del Nivel 2, menos las provisiones genéricas que puedan reconocerse en el capital del Nivel 2. Si el mínimo fuera mayor, los bancos deberán añadir 12,5 veces la diferencia a sus activos ponderados por el riesgo (la inversa de 8%) para convertir cargos de capital en APR (Activos ponderados por riesgo).</p>
+<p>De forma muy resumida el Método Estándar se refiere a la asignación de una calificación al riesgo expuesto, a mejor calificación menor el riesgo. El valor de cada activo se multiplica por su ponderación de riesgo para obtener los APR, pueden entrar en Nivel 2 hasta un 1.25%, son provisiones genéricas.</p>
+<p>Método basado en calificaciones internas (IRB) en este método se excluyen las provisiones anteriores del Nivel 2 y se compara la pérdida esperada (EL) con las provisiones, si es mayor a las provisiones, la diferencia se deduce mitad y mirad entre el Nivel 1 y 2.</p>
+<p>El riesgo operativo se define como: “el riesgo de pérdida debido a la inadecuación o a fallos de los procesos, el personal y los sistemas internos o bien a causa de acontecimientos externos. Esta definición incluye el riesgo legal, pero excluye el riesgo estratégico y el de reputación.” (Comité de Supervisión Bancaria de Basilea, 2004, p.&nbsp;128).</p>
+<p>Se ofrecen tres enfoques para que los bancos puedan adoptar en coordinación con los supervisores.</p>
+<p>Método del Indicador Básico, donde el requerimiento de capital se calcula como un porcentaje fijo del 15% del promedio del margen bruto anual positivo de los últimos tres años.</p>
+<p>El Método Estándar divide las actividades del banco en 8 líneas de negocio: finanzas corporativas, negociación y ventas, banca minorista, banca comercial, pagos y liquidación, servicios de agencia, administración de activos e intermediación minorista. Donde el requerimiento de capital de la línea de negocio se calcula multiplicando el ingreso bruto por un factor beta que se le asigna a cada una de las líneas, el requerimiento total es la suma de ingresos brutos por las betas en cada línea.</p>
+<p>El Método de Medición Avanzada es el método más sofisticado para calcular los requerimientos de capital para el riesgo operativo, se basa en la combinación de cuatro elementos fundamentales: Datos internos sobre pérdidas, datos externos relevantes, análisis de escenarios y factores del entorno de negocio y control interno. Estos datos se recopilan y se analizan de forma ponderada con un proceso transparente y con este se calcula un estimado del riesgo operativo.</p>
+</section>
+<section id="sección-tercera-el-segundo-pilar" class="level4">
+<h4 class="anchored" data-anchor-id="sección-tercera-el-segundo-pilar">Sección tercera: el Segundo Pilar</h4>
+<p>El proceso de examen de supervisión es la revisión de la gestión de riesgo, la transparencia y la responsabilización por parte de las autoridades supervisoras, que el Comité elabora con respecto a los riesgos bancarios, a fin de completar los requisitos mínimos del Primer Pilar y la disciplina del Tercer Pilar. No solo se basa en comprobar el capital sino en evaluar y mejorar los procesos internos del banco para medir, gestionar y capitalizar sus riesgos.</p>
+<p>Este examen supervisor consta de cuatro principios básicos y veremos brevemente cada uno:</p>
+<ul>
+<li><p>Principio 1: Los bancos deberán contar con un proceso para evaluar la suficiencia de su capital total en función de su perfil de riesgo y con una estrategia para el mantenimiento de sus niveles de capital. Los bancos deben demostrar que sus objetivos internos de capital están bien fundamentados con las siguientes cinco características más importantes en un proceso riguroso: vigilancia por parte del consejo de administración y de la Alta Dirección, evaluación rigurosa del capital, evaluación integral de los riesgos, seguimiento de información y examen de los controles internos.</p></li>
+<li><p>Principio 2: Exámenes por parte de los supervisores, estos deben evaluar qué tan adecuadas son las evaluaciones de riesgo interna, la suficiencia de capital, evaluación del entorno de control, cumplimiento de los criterios mínimos y una respuesta por parte de la supervisora cuando detecten deficiencias.</p></li>
+<li><p>Principio 3: Los supervisores deberán esperar que los bancos operen por encima de los coeficientes mínimos de capital regulador y deberán poder exigirles que lo mantengan superior a este mínimo. Por encima del 8% o del primer pilar para cubrir incertidumbres no tratadas en el primer pilar.</p></li>
+<li><p>Principio 4: Los supervisores tratan de intervenir y dar acciones a seguir para mantener los niveles correctos y se espera que adopten las medidas con inmediatez, pueden ir desde recomendaciones hasta exigencias, para corregir deficiencias, aumento transitorio de capital, exigir mejoras en controles, imponer límites, etc.</p></li>
+</ul>
+</section>
+<section id="sección-cuarta-el-tercer-pilar" class="level4">
+<h4 class="anchored" data-anchor-id="sección-cuarta-el-tercer-pilar">Sección cuarta: el Tercer Pilar</h4>
+<p>El objetivo del tercer pilar es fomentar la disciplina del mercado mediante requisitos de divulgación, que le permitan a los agentes externos evaluar la suficiencia de capital y la exposición de riesgos de un banco. Básicamente está hecho para completar los requerimientos mínimos del primer pilar y el proceso de examen de supervisión del segundo.</p>
+<p>Los bancos deberán contar con una política formal de divulgación, aprobada por el consejo de administración. Como regla base una divulgación semestral para la mayoría de los requisitos y si cambia con rapidez deberá ser trimestral.</p>
+</section>
+</section>
+</section>
+<section id="caso-practico" class="level2">
+<h2 class="anchored" data-anchor-id="caso-practico">Caso practico</h2>
+<p>Supongamos que hay cierto banco que tiene una cartera compuesta por un bono corporativo emitido por una empresa calificada como “BBB”, que es un grado medio de inversión. Tenemos la siguiente información:</p>
+<ul>
+<li><p>Valor nominal del bono:1,000,000 USD</p></li>
+<li><p>Vencimiento a 1 año</p></li>
+<li><p>Rendimiento esperado si se mantiene la calificación: 5%</p></li>
+</ul>
+<p>Primero tenemos la matriz de transición de calificaciones</p>
+<p><img src="imagen2.png" class="img-fluid"></p>
+<p>De aquí podemos observar que una empresa BBB tiene 2% de probabilidad de mejorar a AAA, 75% de permanecer en la calificación BBB, 1% de caer en incumplimiento, etc.</p>
+<p>Luego tenemos los valores de mercado de acuerdo a cada calificación, suponiendo que los inversores exigen mayor rendimiento si la calificación baja, lo cual reduce el precio del bono</p>
+<p><img src="imagen3.png" class="img-fluid"></p>
+<p>Continuamos con el cálculo del valor esperado, donde se tiene que multiplicar el valor del bono en cada escenario por la probabilidad de migración</p>
+<ul>
+<li><p>AAA: (2%) (1,030,000) = 20,600</p></li>
+<li><p>AA: (5%) (1,020,000) = 51,000</p></li>
+<li><p>A: (10%) (1,010,000) = 101,000</p></li>
+<li><p>BBB: (75%) (1,000,000) = 750,000</p></li>
+<li><p>BB: (5%) (950,000) = 47,500</p></li>
+<li><p>BB: (5%) (950,000) = 47,5000</p></li>
+<li><p>Default: (1%) (400,000) = 4,000</p></li>
+</ul>
+<p>El valor esperado total es: 992,100 USD</p>
+<p>Por último de aquí podemos interpretar que dicho bono hoy vale 1,000,000 USD, pero el valor esperado ajustado por riesgo usando CreditMetrics es de 992,100 USD y esa diferencia de 7,900 USD representa la pérdida esperada por riesgo de migración crediticia.</p>
+</section>
+<section id="conclusiones-generales" class="level2">
+<h2 class="anchored" data-anchor-id="conclusiones-generales">Conclusiones generales</h2>
+<p>A lo largo del tiempo, la forma en que se entiende y maneja el riesgo financiero ha cambiado mucho, al inicio se basaba más que nada en la experiencia y en cálculos sencillos, pero con el crecimiento de los mercados se hizo necesario tener métodos más precisos y confiables. En ese proceso surgió CreditMetrics, un modelo que permitió medir no solo la posibilidad de que alguien no pagará su deuda, sino que también cómo pueden cambiar la calificaciones crediticias con el tiempo y qué impacto tendría esto en toda una cartera de inversiones, esto fue un gran avance porque ayudó a que las instituciones financieras pudieran anticiparse a escenarios de pérdida y así poder tomar mejores decisiones. Más adelante con la llegada del Basilea II, estos modelos y metodologías se volvieron parte de un marco regulatorio internacional, estableciendo reglas claras sobre cómo medir y cubrir el riesgo de crédito para proteger tanto a las instituciones como al sistema financiero en general; en conjunto, estos desarrollos muestran cómo la administración del riesgo ha pasado de ser un ejercicio más intuitivo a convertirse en una práctica técnica y regulada que hoy es esencial para mantener la estabilidad de los mercados.</p>
+</section>
+<section id="bibliografía" class="level2">
+<h2 class="anchored" data-anchor-id="bibliografía">Bibliografía</h2>
+<p>Evolución histórica de la concepción de la gestión de riesgos de desastres: algunas consideraciones. (s. f.). Kawsaypacha. Recuperado el 28 de agosto de 2025, de PUCP Revistas: <a href="https://revistas.pucp.edu.pe/index.php/Kawsaypacha/article/view/23577/22553" target="_blank">LINK</a></p>
+<p>Zuluaga, C. C. (s. f.). Historia de la Administración Riesgos [Presentación Prezi]. Recuperado el 28 de agosto de 2025, de Prezi: <a href="https://prezi.com/ywwd5fmgxla4/historia-de-la-administracion-riesgos/" target="_blank">LINK</a></p>
+<p>Órezzoli, J. (s. f.). Desde los orígenes hasta el futuro: descubre la gestión. LinkedIn Pulse. Recuperado el 28 de agosto de 2025, de <a href="https://es.linkedin.com/pulse/desde-los-or%C3%ADgenes-hasta-el-futuro-descubre-la-de-gesti%C3%B3n-or%C3%A9zzoli-jzsze" target="_blank">LINK</a></p>
+<p>Luna, J. (mayo, 2025). Dos décadas de evolución en la gestión de riesgo empresarial. Delineando Estrategias. Recuperado el 28 de agosto de 2025, de <a href="https://www.delineandoestrategias.com.mx/blog/dos-decadas-de-evolucion-en-la-gestion-de-riesgo-empresarial" target="_blank">LINK</a></p>
+<p>Superintendencia de Bancos de Guatemala. (s. f.). FAQ ES-IN-01 [Artículo web]. Recuperado el 28 de agosto de 2025, de <a href="https://www.sib.gob.gt/c/journal/view_article_content?groupId=10097&amp;articleId=FAQ_ES-IN-01&amp;version=1.0" target="_blank">LINK</a></p>
+<p>EGADE Ideas. (s. f.). ¿Por qué colapsan los bancos en EE-UU y en México no? EGADE Tecnológico de Monterrey. Recuperado el 28 de agosto de 2025, de <a href="https://egade.tec.mx/es/egade-ideas/opinion/por-que-colapsan-los-bancos-en-ee-uu-y-en-mexico-no" target="_blank">LINK</a></p>
+<p>Basel Committee on Banking Supervision. (2004, junio). Basel II: Revised international capital framework. Recuperado el 28 de agosto de 2025, de <a href="https://www-bis-org.translate.goog/publ/bcbsca.htm" target="_blank">LINK</a></p>
+<p>Comité de Supervisión Bancaria de Basilea. (2004). Convergencia internacional de medidas y normas de capital: marco revisado (BCBS 107, versión en español). Banco de Pagos Internacionales. <a href="https://www.bis.org/publ/bcbs107.htm" target="_blank">LINK</a></p>
+<p>Pérez Porto, J., &amp; Merino, M. (2022, 30 de noviembre). Default – Qué es, definición y concepto. Definicion.de. Recuperado el 28 de agosto de 2025, de <a href="https://definicion.de/default/" target="_blank">LINK</a></p>
+<p>Almenara Juste, C., &amp; Ludeña, J. A. (2024, 11 de marzo). Calidad crediticia: Qué es, clasificación y cómo se mide. Economipedia. Recuperado el 28 de agosto de 2025, de <a href="https://economipedia.com/definiciones/calidad-crediticia.html" target="_blank">LINK</a></p>
+<p>Economipedia. (2024, 17 de abril). Calificación crediticia: Qué es y para qué sirve. Recuperado el 28 de agosto de 2025, de <a href="https://economipedia.com/definiciones/calificacion-crediticia-rating.html" target="_blank">LINK</a></p>
+<p>Sevilla Arias, A., &amp; Westreicher, G. (2020, 1 de octubre). Valor en riesgo (VaR). Economipedia. Recuperado el 28 de agosto de 2025, de <a href="https://economipedia.com/definiciones/valor-en-riesgo-var.html" target="_blank">LINK</a></p>
+<p>FasterCapital. (2025, 4 de abril). CreditMetrics: El impacto de CreditMetrics en la financiación inicial y las relaciones con los inversores. Recuperado el 28 de agosto de 2025, de <a href="https://fastercapital.com/es/contenido/CreditMetrics--El-impacto-de-CreditMetrics-en-la-financiacion-inicial-y-las-relaciones-con-los-inversores.html" target="_blank">LINK</a></p>
+<p>García S. M. (s. f.). [Título del capítulo] [Capítulo 3]. En [Título del documento o libro]. Universidad de las Américas Puebla. Recuperado el 28 de agosto de 2025, de <a href="https://catarina.udlap.mx/u_dl_a/tales/documentos/laex/garcia_s_m/capitulo3.pdf" target="_blank">LINK</a></p>
+<p>RiskMetrics Group, Inc.&nbsp;(2007). CreditMetrics™ — Technical Document [Documento PDF]. Recuperado el 28 de agosto de 2025, de <a href="https://www.msci.com/documents/10199/93396227-d449-4229-9143-24a94dab122f" target="_blank">LINK</a></p>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copiado");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copiado");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
